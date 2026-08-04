@@ -1,0 +1,10 @@
+# Carpetas temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de entorno virtual si los usas
+venv/
+.venv/
+
+# Configuración local de VS Code
+.vscode/
